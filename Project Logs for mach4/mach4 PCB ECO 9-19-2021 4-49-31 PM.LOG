@@ -1,0 +1,7 @@
+Added Pin To Net: NetName=VCC_3V3 Pin=C26-2
+Added Pin To Net: NetName=VCC_3V3 Pin=C27-2
+Added Pin To Net: NetName=VCC_3V3 Pin=R22-1
+Added Pin To Net: NetName=VCC_3V3 Pin=R30-2
+Added Member To Class: ClassName=mach4_2 Member=Component F2 RES
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

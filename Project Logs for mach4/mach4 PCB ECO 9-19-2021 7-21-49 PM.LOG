@@ -1,0 +1,3 @@
+Change Component Footprint: Designator=D4 Old Footprint=BAT43W-7-F New Footprint=D
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

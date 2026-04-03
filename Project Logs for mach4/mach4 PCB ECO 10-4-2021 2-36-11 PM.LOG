@@ -1,0 +1,7 @@
+Added Component: Designator=U8(U8)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=GND Pin=U8-1
+Added Pin To Net: NetName=NetR30_1 Pin=U8-2
+Added Pin To Net: NetName=NetR30_1 Pin=U8-2
+Added Pin To Net: NetName=NetR30_1 Pin=U8-2
+Added Member To Class: ClassName=MACH4 Member=Component U8 CJ1117 3.3

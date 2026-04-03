@@ -1,0 +1,16 @@
+Added Component: Designator=X1(SG)
+Add component. Clean all parameters for all variants
+Added Component: Designator=X3(SG)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=NetR8_1 Pin=X1-1
+Added Pin To Net: NetName=GND Pin=X1-2
+Added Pin To Net: NetName=NetR55_1 Pin=X1-3
+Added Pin To Net: NetName=NetC3_2 Pin=X1-4
+Added Pin To Net: NetName=NetR54_1 Pin=X3-1
+Added Pin To Net: NetName=GND Pin=X3-2
+Added Pin To Net: NetName=NetR56_1 Pin=X3-3
+Added Pin To Net: NetName=NetC3_2 Pin=X3-4
+Added Member To Class: ClassName=MACH4 Member=Component X1 SG
+Added Member To Class: ClassName=MACH4 Member=Component X3 SG
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

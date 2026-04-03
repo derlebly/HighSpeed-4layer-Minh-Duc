@@ -1,0 +1,6 @@
+Added Component: Designator=TP1(jp1)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=NetTP1_1 Pin=TP1-1
+Added Member To Class: ClassName=mach4_2 Member=Component TP1 jp1
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

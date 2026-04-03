@@ -1,0 +1,28 @@
+Removed Pin From Net: NetName=NetC72_1 Pin=U14-1
+Removed Pin From Net: NetName=NetC72_1 Pin=U14-1
+Removed Pin From Net: NetName=GND Pin=U14-2
+Removed Pin From Net: NetName=GND Pin=U14-2
+Removed Pin From Net: NetName=NetC114_1 Pin=U14-4
+Removed Member From Class: ClassName=MACH4 Member=U14
+Added Component: Designator=2(TPS)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=GND Pin=2-1
+Added Pin To Net: NetName=NetC72_1 Pin=2-3
+Added Pin To Net: NetName=NetC114_1 Pin=2-4
+Change Net Name : Old Net Name=NetC72_1 New Net Name=Net2_3
+Change Net Name : Old Net Name=NetC114_1 New Net Name=Net2_4
+Added Pin To Net: NetName=Net2_2 Pin=2-2
+Added Pin To Net: NetName=Net2_2 Pin=2-2
+Added Pin To Net: NetName=Net2_2 Pin=C113-2
+Added Pin To Net: NetName=Net2_2 Pin=L6-1
+Added Net: Name=Net2_2
+Added Pin To Net: NetName=Net2_5 Pin=2-5
+Added Pin To Net: NetName=Net2_5 Pin=R7-2
+Added Pin To Net: NetName=Net2_5 Pin=R201-1
+Added Net: Name=Net2_5
+Added Pin To Net: NetName=Net2_6 Pin=2-6
+Added Pin To Net: NetName=Net2_6 Pin=C113-1
+Added Net: Name=Net2_6
+Added Member To Class: ClassName=MACH4 Member=Component 2 TPS
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

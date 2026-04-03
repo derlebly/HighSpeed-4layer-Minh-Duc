@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=C72 Old Footprint=cap2 New Footprint=Lh
+Change Component Footprint: Designator=C108 Old Footprint=cap2 New Footprint=Lh
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

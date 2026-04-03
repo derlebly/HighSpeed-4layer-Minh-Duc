@@ -1,0 +1,8 @@
+Change Component Designator: OldDesignator=2 NewDesignator=U14
+Change Net Name : Old Net Name=Net2_2 New Net Name=NetC113_2
+Change Net Name : Old Net Name=Net2_3 New Net Name=NetC72_1
+Change Net Name : Old Net Name=Net2_4 New Net Name=NetC114_1
+Change Net Name : Old Net Name=Net2_5 New Net Name=NetR7_2
+Change Net Name : Old Net Name=Net2_6 New Net Name=NetC113_1
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

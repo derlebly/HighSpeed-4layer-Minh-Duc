@@ -1,0 +1,6 @@
+Added Pin To Net: NetName=VCC_5V Pin=C28-2
+Added Pin To Net: NetName=VCC_5V Pin=L4-2
+Added Pin To Net: NetName=VCC_5V Pin=L5-2
+Added Pin To Net: NetName=VCC_5V Pin=U8-3
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

@@ -1,0 +1,36 @@
+Removed Pin From Net: NetName=NetC72_1 Pin=R7-2
+Change Component Footprint: Designator=R7 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R8 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R21 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R22 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R25 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R26 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R27 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R28 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R29 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R30 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R32 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R34 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R35 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R36 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R37 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R38 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R46 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R47 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R49 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R50 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R51 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R54 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R55 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R56 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R64 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R66 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R115 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R201 Old Footprint=F6 New Footprint=res2
+Change Component Footprint: Designator=R? Old Footprint=F6 New Footprint=res2
+Change Component Designator: OldDesignator=R? NewDesignator=R48
+Added Pin To Net: NetName=NetC72_1 Pin=R7-1
+Added Pin To Net: NetName=NetR7_2 Pin=R7-2
+Added Pin To Net: NetName=NetR7_2 Pin=R201-1
+Added Pin To Net: NetName=NetR7_2 Pin=U14-3
+Added Net: Name=NetR7_2

@@ -1,0 +1,53 @@
+Added Component: Designator=U10(J40)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=NetC32_2 Pin=U10-1
+Added Pin To Net: NetName=NetC32_2 Pin=U10-1
+Added Pin To Net: NetName=VCC_5V_PI Pin=U10-2
+Added Pin To Net: NetName=VCC_5V_PI Pin=U10-2
+Added Pin To Net: NetName=SDA_RPI Pin=U10-3
+Added Pin To Net: NetName=SDA_RPI Pin=U10-3
+Added Pin To Net: NetName=VCC_5V_PI Pin=U10-4
+Added Pin To Net: NetName=VCC_5V_PI Pin=U10-4
+Added Pin To Net: NetName=SCL_RPI Pin=U10-5
+Added Pin To Net: NetName=SCL_RPI Pin=U10-5
+Added Pin To Net: NetName=GND Pin=U10-6
+Added Pin To Net: NetName=GND Pin=U10-6
+Added Pin To Net: NetName=NetLabel142 Pin=U10-9
+Added Pin To Net: NetName=NetLabel142 Pin=U10-9
+Added Pin To Net: NetName=SPI1_CEO Pin=U10-12
+Added Pin To Net: NetName=SPI1_CEO Pin=U10-12
+Added Pin To Net: NetName=GND Pin=U10-14
+Added Pin To Net: NetName=GND Pin=U10-14
+Added Pin To Net: NetName=NetC33_2 Pin=U10-17
+Added Pin To Net: NetName=NetC33_2 Pin=U10-17
+Added Pin To Net: NetName=GPIO_24_RPI Pin=U10-18
+Added Pin To Net: NetName=GPIO_24_RPI Pin=U10-18
+Added Pin To Net: NetName=SPI0_MOSI Pin=U10-19
+Added Pin To Net: NetName=SPI0_MOSI Pin=U10-19
+Added Pin To Net: NetName=GND Pin=U10-20
+Added Pin To Net: NetName=GND Pin=U10-20
+Added Pin To Net: NetName=SPI0_MISO Pin=U10-21
+Added Pin To Net: NetName=SPI0_MISO Pin=U10-21
+Added Pin To Net: NetName=GPIO_25_RPI Pin=U10-22
+Added Pin To Net: NetName=GPIO_25_RPI Pin=U10-22
+Added Pin To Net: NetName=SPI0_CLK Pin=U10-23
+Added Pin To Net: NetName=SPI0_CLK Pin=U10-23
+Added Pin To Net: NetName=SPI0_CEO Pin=U10-24
+Added Pin To Net: NetName=SPI0_CEO Pin=U10-24
+Added Pin To Net: NetName=GND Pin=U10-25
+Added Pin To Net: NetName=GND Pin=U10-25
+Added Pin To Net: NetName=GND Pin=U10-30
+Added Pin To Net: NetName=GND Pin=U10-30
+Added Pin To Net: NetName=GND Pin=U10-34
+Added Pin To Net: NetName=GND Pin=U10-34
+Added Pin To Net: NetName=SPI1_MISO Pin=U10-35
+Added Pin To Net: NetName=SPI1_MISO Pin=U10-35
+Added Pin To Net: NetName=SPI1_MOSI Pin=U10-38
+Added Pin To Net: NetName=SPI1_MOSI Pin=U10-38
+Added Pin To Net: NetName=GND Pin=U10-39
+Added Pin To Net: NetName=GND Pin=U10-39
+Added Pin To Net: NetName=SPI1_CLK Pin=U10-40
+Added Pin To Net: NetName=SPI1_CLK Pin=U10-40
+Added Member To Class: ClassName=MACH4 Member=Component U10 jp40
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

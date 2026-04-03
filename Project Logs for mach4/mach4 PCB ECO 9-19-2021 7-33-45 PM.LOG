@@ -1,0 +1,4 @@
+Change Component Footprint: Designator=D1 Old Footprint=res3 New Footprint=D2
+Change Component Comment : Designator=D1 Old Comment=RES New Comment=DIOT
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

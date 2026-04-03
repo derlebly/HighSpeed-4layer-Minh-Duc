@@ -1,0 +1,10 @@
+Removed Pin From Net: NetName=VCC_5V_PI Pin=Q1-2
+Change Component Comment : Designator=Q1 Old Comment=Q1 New Comment=
+Added Pin To Net: NetName=VCC_5V_PI Pin=Q1-3
+Added Pin To Net: NetName=VCC_5V_PI Pin=Q1-3
+Added Pin To Net: NetName=VCC_5V_PI Pin=Q1-3
+Added Pin To Net: NetName=VCC_5V_PI Pin=Q1-3
+Added Pin To Net: NetName=NetQ1_2 Pin=Q1-2
+Added Pin To Net: NetName=NetQ1_2 Pin=Q2-3
+Added Pin To Net: NetName=NetQ1_2 Pin=R32-1
+Added Net: Name=NetQ1_2

@@ -1,0 +1,596 @@
+Added Component: Designator=C1(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C2(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C3(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C8(dmg)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C9(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C19(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C20(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C21(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C22(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C23(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C24(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C26(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C27(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C28(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C29(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C30(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C31(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C32(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C33(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C34(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C35(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C36(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C37(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C38(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C42(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C43(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C69(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C72(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C73(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C108(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C113(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C114(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C118(cap2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C133(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=C134(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D1(DIOT)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D2(DIOT)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D4(BAT43W-7-F)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D5(DIOT)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D6(DIOT)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D9(DIOT)
+Add component. Clean all parameters for all variants
+Added Component: Designator=D66(DIOT)
+Add component. Clean all parameters for all variants
+Added Component: Designator=F2(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=F6(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=J2(Medium - Header 3)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=J3(J6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=J4(J6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=J6(Medium - Header 2)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=J9(Medium - Header 3)
+Add component. Clean all parameters for all variants
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=L1(Lh)
+Add component. Clean all parameters for all variants
+Added Component: Designator=L3(Lh)
+Add component. Clean all parameters for all variants
+Added Component: Designator=L4(Lh)
+Add component. Clean all parameters for all variants
+Added Component: Designator=L5(Lh)
+Add component. Clean all parameters for all variants
+Added Component: Designator=L6(Lh)
+Add component. Clean all parameters for all variants
+Added Component: Designator=Q1(Q1)
+Add component. Clean all parameters for all variants
+Added Component: Designator=Q2(dmg)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R1(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R2(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R3(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R4(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R5(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R6(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R7(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R8(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R21(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R22(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R25(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R26(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R27(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R28(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R29(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R30(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R32(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R34(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R35(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R36(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R37(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R38(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R39(res2)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R46(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R47(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R49(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R50(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R51(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R54(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R55(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R56(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R64(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R66(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R115(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R201(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=R?(F6)
+Add component. Clean all parameters for all variants
+Added Component: Designator=SW1(SW1)
+Add component. Clean all parameters for all variants
+Added Component: Designator=TP1(jp1)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U1(ata)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U2(PCA)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U3(ata)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U4(MCP)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U6(dmg)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U7(dmg)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U9(DNP)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U10(J40)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U11(MCP)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U12(dmg)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U13(dmg)
+Add component. Clean all parameters for all variants
+Added Component: Designator=U14(TPS)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=CAN_0_H Pin=J2-1
+Added Pin To Net: NetName=CAN_0_H Pin=U3-7
+Added Pin To Net: NetName=CAN_0_H Pin=U6-1
+Added Net: Name=CAN_0_H
+Added Pin To Net: NetName=CAN_0_L Pin=J2-2
+Added Pin To Net: NetName=CAN_0_L Pin=U3-6
+Added Pin To Net: NetName=CAN_0_L Pin=U7-2
+Added Net: Name=CAN_0_L
+Added Pin To Net: NetName=CAN_1_H Pin=J9-1
+Added Pin To Net: NetName=CAN_1_H Pin=U1-7
+Added Pin To Net: NetName=CAN_1_H Pin=U12-1
+Added Net: Name=CAN_1_H
+Added Pin To Net: NetName=CAN_1_L Pin=J9-2
+Added Pin To Net: NetName=CAN_1_L Pin=U1-6
+Added Pin To Net: NetName=CAN_1_L Pin=U13-2
+Added Net: Name=CAN_1_L
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=GND Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C19-1
+Added Pin To Net: NetName=GND Pin=C20-1
+Added Pin To Net: NetName=GND Pin=C21-1
+Added Pin To Net: NetName=GND Pin=C22-1
+Added Pin To Net: NetName=GND Pin=C23-2
+Added Pin To Net: NetName=GND Pin=C24-1
+Added Pin To Net: NetName=GND Pin=C26-1
+Added Pin To Net: NetName=GND Pin=C27-1
+Added Pin To Net: NetName=GND Pin=C28-1
+Added Pin To Net: NetName=GND Pin=C29-2
+Added Pin To Net: NetName=GND Pin=C30-1
+Added Pin To Net: NetName=GND Pin=C31-1
+Added Pin To Net: NetName=GND Pin=C32-1
+Added Pin To Net: NetName=GND Pin=C33-1
+Added Pin To Net: NetName=GND Pin=C34-2
+Added Pin To Net: NetName=GND Pin=C35-2
+Added Pin To Net: NetName=GND Pin=C36-2
+Added Pin To Net: NetName=GND Pin=C37-2
+Added Pin To Net: NetName=GND Pin=C38-2
+Added Pin To Net: NetName=GND Pin=C42-2
+Added Pin To Net: NetName=GND Pin=C43-2
+Added Pin To Net: NetName=GND Pin=C69-2
+Added Pin To Net: NetName=GND Pin=C72-2
+Added Pin To Net: NetName=GND Pin=C73-2
+Added Pin To Net: NetName=GND Pin=C108-2
+Added Pin To Net: NetName=GND Pin=C118-2
+Added Pin To Net: NetName=GND Pin=C133-2
+Added Pin To Net: NetName=GND Pin=C134-2
+Added Pin To Net: NetName=GND Pin=D2-2
+Added Pin To Net: NetName=GND Pin=D4-1
+Added Pin To Net: NetName=GND Pin=D5-2
+Added Pin To Net: NetName=GND Pin=D6-2
+Added Pin To Net: NetName=GND Pin=D66-1
+Added Pin To Net: NetName=GND Pin=J2-3
+Added Pin To Net: NetName=GND Pin=J3-4
+Added Pin To Net: NetName=GND Pin=J3-5
+Added Pin To Net: NetName=GND Pin=J4-4
+Added Pin To Net: NetName=GND Pin=J4-5
+Added Pin To Net: NetName=GND Pin=J6-2
+Added Pin To Net: NetName=GND Pin=J9-3
+Added Pin To Net: NetName=GND Pin=Q2-2
+Added Pin To Net: NetName=GND Pin=R46-2
+Added Pin To Net: NetName=GND Pin=R49-2
+Added Pin To Net: NetName=GND Pin=R50-2
+Added Pin To Net: NetName=GND Pin=R66-2
+Added Pin To Net: NetName=GND Pin=R201-2
+Added Pin To Net: NetName=GND Pin=SW1-3
+Added Pin To Net: NetName=GND Pin=SW1-4
+Added Pin To Net: NetName=GND Pin=SW1-4
+Added Pin To Net: NetName=GND Pin=SW1-4
+Added Pin To Net: NetName=GND Pin=SW1-4
+Added Pin To Net: NetName=GND Pin=U1-2
+Added Pin To Net: NetName=GND Pin=U2-1
+Added Pin To Net: NetName=GND Pin=U3-2
+Added Pin To Net: NetName=GND Pin=U4-7
+Added Pin To Net: NetName=GND Pin=U6-2
+Added Pin To Net: NetName=GND Pin=U7-1
+Added Pin To Net: NetName=GND Pin=U9-2
+Added Pin To Net: NetName=GND Pin=U10-6
+Added Pin To Net: NetName=GND Pin=U10-14
+Added Pin To Net: NetName=GND Pin=U10-20
+Added Pin To Net: NetName=GND Pin=U10-25
+Added Pin To Net: NetName=GND Pin=U10-30
+Added Pin To Net: NetName=GND Pin=U10-34
+Added Pin To Net: NetName=GND Pin=U10-39
+Added Pin To Net: NetName=GND Pin=U11-7
+Added Pin To Net: NetName=GND Pin=U12-2
+Added Pin To Net: NetName=GND Pin=U13-1
+Added Pin To Net: NetName=GND Pin=U14-2
+Added Pin To Net: NetName=GND Pin=U14-2
+Added Net: Name=GND
+Added Pin To Net: NetName=GPIO_24_RPI Pin=R38-2
+Added Pin To Net: NetName=GPIO_24_RPI Pin=U10-18
+Added Net: Name=GPIO_24_RPI
+Added Pin To Net: NetName=GPIO_25_RPI Pin=R29-2
+Added Pin To Net: NetName=GPIO_25_RPI Pin=U10-22
+Added Net: Name=GPIO_25_RPI
+Added Pin To Net: NetName=NetC8_2 Pin=C8-2
+Added Pin To Net: NetName=NetC8_2 Pin=R30-1
+Added Net: Name=NetC8_2
+Added Pin To Net: NetName=NetC8_3 Pin=C8-3
+Added Pin To Net: NetName=NetC8_3 Pin=C28-2
+Added Pin To Net: NetName=NetC8_3 Pin=L4-2
+Added Pin To Net: NetName=NetC8_3 Pin=L5-2
+Added Net: Name=NetC8_3
+Added Pin To Net: NetName=NetC24_2 Pin=C24-2
+Added Pin To Net: NetName=NetC24_2 Pin=L3-1
+Added Pin To Net: NetName=NetC24_2 Pin=R54-2
+Added Net: Name=NetC24_2
+Added Pin To Net: NetName=NetC26_2 Pin=C26-2
+Added Pin To Net: NetName=NetC26_2 Pin=C27-2
+Added Pin To Net: NetName=NetC26_2 Pin=R22-1
+Added Pin To Net: NetName=NetC26_2 Pin=R30-2
+Added Net: Name=NetC26_2
+Added Pin To Net: NetName=NetC30_2 Pin=C30-2
+Added Pin To Net: NetName=NetC30_2 Pin=R5-2
+Added Pin To Net: NetName=NetC30_2 Pin=R6-2
+Added Net: Name=NetC30_2
+Added Pin To Net: NetName=NetC32_2 Pin=C32-2
+Added Pin To Net: NetName=NetC32_2 Pin=U10-1
+Added Pin To Net: NetName=NetC32_2 Pin=U10-1
+Added Pin To Net: NetName=NetC32_2 Pin=U10-1
+Added Net: Name=NetC32_2
+Added Pin To Net: NetName=NetC33_2 Pin=C33-2
+Added Pin To Net: NetName=NetC33_2 Pin=U10-17
+Added Net: Name=NetC33_2
+Added Pin To Net: NetName=NetC34_1 Pin=C34-1
+Added Pin To Net: NetName=NetC34_1 Pin=C35-1
+Added Pin To Net: NetName=NetC34_1 Pin=D4-2
+Added Pin To Net: NetName=NetC34_1 Pin=D9-1
+Added Pin To Net: NetName=NetC34_1 Pin=U10-2
+Added Pin To Net: NetName=NetC34_1 Pin=U10-4
+Added Net: Name=NetC34_1
+Added Pin To Net: NetName=NetC42_1 Pin=C42-1
+Added Pin To Net: NetName=NetC42_1 Pin=Q2-1
+Added Pin To Net: NetName=NetC42_1 Pin=R46-1
+Added Pin To Net: NetName=NetC42_1 Pin=R?-1
+Added Net: Name=NetC42_1
+Added Pin To Net: NetName=NetC72_1 Pin=C72-1
+Added Pin To Net: NetName=NetC72_1 Pin=C108-1
+Added Pin To Net: NetName=NetC72_1 Pin=C118-1
+Added Pin To Net: NetName=NetC72_1 Pin=F6-2
+Added Pin To Net: NetName=NetC72_1 Pin=R7-2
+Added Pin To Net: NetName=NetC72_1 Pin=U14-1
+Added Pin To Net: NetName=NetC72_1 Pin=U14-1
+Added Net: Name=NetC72_1
+Added Pin To Net: NetName=NetC113_1 Pin=C113-1
+Added Pin To Net: NetName=NetC113_1 Pin=U14-6
+Added Net: Name=NetC113_1
+Added Pin To Net: NetName=NetC113_2 Pin=C113-2
+Added Pin To Net: NetName=NetC113_2 Pin=L6-1
+Added Pin To Net: NetName=NetC113_2 Pin=U14-5
+Added Net: Name=NetC113_2
+Added Pin To Net: NetName=NetC114_1 Pin=C114-1
+Added Pin To Net: NetName=NetC114_1 Pin=R66-1
+Added Pin To Net: NetName=NetC114_1 Pin=R115-2
+Added Pin To Net: NetName=NetC114_1 Pin=U14-4
+Added Net: Name=NetC114_1
+Added Pin To Net: NetName=NetC114_2 Pin=C114-2
+Added Pin To Net: NetName=NetC114_2 Pin=R64-2
+Added Pin To Net: NetName=NetC114_2 Pin=R115-1
+Added Net: Name=NetC114_2
+Added Pin To Net: NetName=NetD1_2 Pin=D1-2
+Added Pin To Net: NetName=NetD1_2 Pin=F6-1
+Added Net: Name=NetD1_2
+Added Pin To Net: NetName=NetD2_1 Pin=D2-1
+Added Pin To Net: NetName=NetD2_1 Pin=R21-2
+Added Net: Name=NetD2_1
+Added Pin To Net: NetName=NetD5_1 Pin=D5-1
+Added Pin To Net: NetName=NetD5_1 Pin=R22-2
+Added Net: Name=NetD5_1
+Added Pin To Net: NetName=NetD6_1 Pin=D6-1
+Added Pin To Net: NetName=NetD6_1 Pin=R51-2
+Added Net: Name=NetD6_1
+Added Pin To Net: NetName=NetF2_1 Pin=F2-1
+Added Pin To Net: NetName=NetF2_1 Pin=L1-2
+Added Net: Name=NetF2_1
+Added Pin To Net: NetName=NetLabel142 Pin=U10-9
+Added Net: Name=NetLabel142
+Added Pin To Net: NetName=NetQ1_4 Pin=Q2-3
+Added Pin To Net: NetName=NetQ1_4 Pin=R32-1
+Added Net: Name=NetQ1_4
+Added Pin To Net: NetName=NetR1_1 Pin=R1-1
+Added Pin To Net: NetName=NetR1_1 Pin=U2-7
+Added Pin To Net: NetName=NetR1_1 Pin=U2-8
+Added Net: Name=NetR1_1
+Added Pin To Net: NetName=NetR3_1 Pin=R3-1
+Added Net: Name=NetR3_1
+Added Pin To Net: NetName=NetR3_2 Pin=R3-2
+Added Net: Name=NetR3_2
+Added Pin To Net: NetName=NetR7_1 Pin=R7-1
+Added Pin To Net: NetName=NetR7_1 Pin=R201-1
+Added Pin To Net: NetName=NetR7_1 Pin=U14-3
+Added Net: Name=NetR7_1
+Added Pin To Net: NetName=NetR8_1 Pin=R8-1
+Added Net: Name=NetR8_1
+Added Pin To Net: NetName=NetR25_1 Pin=R25-1
+Added Pin To Net: NetName=NetR25_1 Pin=U4-12
+Added Net: Name=NetR25_1
+Added Pin To Net: NetName=NetR26_1 Pin=R26-1
+Added Pin To Net: NetName=NetR26_1 Pin=U4-11
+Added Net: Name=NetR26_1
+Added Pin To Net: NetName=NetR27_1 Pin=R27-1
+Added Pin To Net: NetName=NetR27_1 Pin=U4-10
+Added Net: Name=NetR27_1
+Added Pin To Net: NetName=NetR28_1 Pin=R28-1
+Added Pin To Net: NetName=NetR28_1 Pin=U4-13
+Added Net: Name=NetR28_1
+Added Pin To Net: NetName=NetR29_1 Pin=R29-1
+Added Pin To Net: NetName=NetR29_1 Pin=U4-4
+Added Net: Name=NetR29_1
+Added Pin To Net: NetName=NetR34_1 Pin=R34-1
+Added Pin To Net: NetName=NetR34_1 Pin=U11-12
+Added Net: Name=NetR34_1
+Added Pin To Net: NetName=NetR35_1 Pin=R35-1
+Added Pin To Net: NetName=NetR35_1 Pin=U11-11
+Added Net: Name=NetR35_1
+Added Pin To Net: NetName=NetR36_1 Pin=R36-1
+Added Pin To Net: NetName=NetR36_1 Pin=U11-10
+Added Net: Name=NetR36_1
+Added Pin To Net: NetName=NetR37_1 Pin=R37-1
+Added Pin To Net: NetName=NetR37_1 Pin=U11-13
+Added Net: Name=NetR37_1
+Added Pin To Net: NetName=NetR38_1 Pin=R38-1
+Added Pin To Net: NetName=NetR38_1 Pin=U11-4
+Added Net: Name=NetR38_1
+Added Pin To Net: NetName=NetR39_1 Pin=R39-1
+Added Net: Name=NetR39_1
+Added Pin To Net: NetName=NetR39_2 Pin=R39-2
+Added Net: Name=NetR39_2
+Added Pin To Net: NetName=NetR47_2 Pin=R47-2
+Added Pin To Net: NetName=NetR47_2 Pin=SW1-1
+Added Net: Name=NetR47_2
+Added Pin To Net: NetName=NetR49_1 Pin=R49-1
+Added Pin To Net: NetName=NetR49_1 Pin=U3-8
+Added Net: Name=NetR49_1
+Added Pin To Net: NetName=NetR50_1 Pin=R50-1
+Added Pin To Net: NetName=NetR50_1 Pin=U1-8
+Added Net: Name=NetR50_1
+Added Pin To Net: NetName=NetR54_1 Pin=R54-1
+Added Net: Name=NetR54_1
+Added Pin To Net: NetName=NetR55_1 Pin=R55-1
+Added Net: Name=NetR55_1
+Added Pin To Net: NetName=NetR55_2 Pin=R55-2
+Added Pin To Net: NetName=NetR55_2 Pin=U11-6
+Added Net: Name=NetR55_2
+Added Pin To Net: NetName=NetR56_1 Pin=R56-1
+Added Net: Name=NetR56_1
+Added Pin To Net: NetName=NetR56_2 Pin=R56-2
+Added Pin To Net: NetName=NetR56_2 Pin=U4-6
+Added Net: Name=NetR56_2
+Added Pin To Net: NetName=NetTP1_1 Pin=TP1-1
+Added Pin To Net: NetName=NetTP1_1 Pin=U9-5
+Added Net: Name=NetTP1_1
+Added Pin To Net: NetName=RX_A Pin=U1-1
+Added Pin To Net: NetName=RX_A Pin=U1-1
+Added Pin To Net: NetName=RX_A Pin=U3-1
+Added Pin To Net: NetName=RX_A Pin=U3-1
+Added Pin To Net: NetName=RX_A Pin=U4-1
+Added Pin To Net: NetName=RX_A Pin=U11-1
+Added Net: Name=RX_A
+Added Pin To Net: NetName=SCL_H Pin=J3-1
+Added Pin To Net: NetName=SCL_H Pin=J4-1
+Added Pin To Net: NetName=SCL_H Pin=R2-1
+Added Pin To Net: NetName=SCL_H Pin=U2-6
+Added Net: Name=SCL_H
+Added Pin To Net: NetName=SCL_RPI Pin=R5-1
+Added Pin To Net: NetName=SCL_RPI Pin=U2-3
+Added Pin To Net: NetName=SCL_RPI Pin=U9-1
+Added Pin To Net: NetName=SCL_RPI Pin=U9-1
+Added Pin To Net: NetName=SCL_RPI Pin=U10-5
+Added Net: Name=SCL_RPI
+Added Pin To Net: NetName=SDA_H Pin=J3-2
+Added Pin To Net: NetName=SDA_H Pin=J4-2
+Added Pin To Net: NetName=SDA_H Pin=R4-1
+Added Pin To Net: NetName=SDA_H Pin=U2-5
+Added Net: Name=SDA_H
+Added Pin To Net: NetName=SDA_RPI Pin=R6-1
+Added Pin To Net: NetName=SDA_RPI Pin=U2-4
+Added Pin To Net: NetName=SDA_RPI Pin=U9-3
+Added Pin To Net: NetName=SDA_RPI Pin=U10-3
+Added Net: Name=SDA_RPI
+Added Pin To Net: NetName=SPI0_CEO Pin=R28-2
+Added Pin To Net: NetName=SPI0_CEO Pin=U10-24
+Added Net: Name=SPI0_CEO
+Added Pin To Net: NetName=SPI0_CLK Pin=R27-2
+Added Pin To Net: NetName=SPI0_CLK Pin=U10-23
+Added Net: Name=SPI0_CLK
+Added Pin To Net: NetName=SPI0_MISO Pin=R25-2
+Added Pin To Net: NetName=SPI0_MISO Pin=U10-21
+Added Net: Name=SPI0_MISO
+Added Pin To Net: NetName=SPI0_MOSI Pin=R26-2
+Added Pin To Net: NetName=SPI0_MOSI Pin=U10-19
+Added Net: Name=SPI0_MOSI
+Added Pin To Net: NetName=SPI1_CEO Pin=R37-2
+Added Pin To Net: NetName=SPI1_CEO Pin=U10-12
+Added Net: Name=SPI1_CEO
+Added Pin To Net: NetName=SPI1_CLK Pin=R36-2
+Added Pin To Net: NetName=SPI1_CLK Pin=U10-40
+Added Net: Name=SPI1_CLK
+Added Pin To Net: NetName=SPI1_MISO Pin=R34-2
+Added Pin To Net: NetName=SPI1_MISO Pin=U10-35
+Added Net: Name=SPI1_MISO
+Added Pin To Net: NetName=SPI1_MOSI Pin=R35-2
+Added Pin To Net: NetName=SPI1_MOSI Pin=U10-38
+Added Net: Name=SPI1_MOSI
+Added Pin To Net: NetName=TX_A Pin=U1-4
+Added Pin To Net: NetName=TX_A Pin=U3-4
+Added Pin To Net: NetName=TX_A Pin=U4-2
+Added Pin To Net: NetName=TX_A Pin=U11-2
+Added Net: Name=TX_A
+Added Pin To Net: NetName=VCC5V2 Pin=C9-1
+Added Pin To Net: NetName=VCC5V2 Pin=C69-1
+Added Pin To Net: NetName=VCC5V2 Pin=C73-1
+Added Pin To Net: NetName=VCC5V2 Pin=C133-1
+Added Pin To Net: NetName=VCC5V2 Pin=C134-1
+Added Pin To Net: NetName=VCC5V2 Pin=D66-2
+Added Pin To Net: NetName=VCC5V2 Pin=L4-1
+Added Pin To Net: NetName=VCC5V2 Pin=L5-1
+Added Pin To Net: NetName=VCC5V2 Pin=L6-2
+Added Pin To Net: NetName=VCC5V2 Pin=R21-1
+Added Pin To Net: NetName=VCC5V2 Pin=R64-1
+Added Net: Name=VCC5V2
+Added Pin To Net: NetName=VCC_3V3 Pin=C2-1
+Added Pin To Net: NetName=VCC_3V3 Pin=C3-2
+Added Pin To Net: NetName=VCC_3V3 Pin=C23-1
+Added Pin To Net: NetName=VCC_3V3 Pin=C29-1
+Added Pin To Net: NetName=VCC_3V3 Pin=C37-1
+Added Pin To Net: NetName=VCC_3V3 Pin=C38-1
+Added Pin To Net: NetName=VCC_3V3 Pin=L3-2
+Added Pin To Net: NetName=VCC_3V3 Pin=R8-2
+Added Pin To Net: NetName=VCC_3V3 Pin=U1-5
+Added Pin To Net: NetName=VCC_3V3 Pin=U2-2
+Added Pin To Net: NetName=VCC_3V3 Pin=U3-5
+Added Pin To Net: NetName=VCC_3V3 Pin=U4-14
+Added Pin To Net: NetName=VCC_3V3 Pin=U9-4
+Added Pin To Net: NetName=VCC_3V3 Pin=U11-14
+Added Net: Name=VCC_3V3
+Added Pin To Net: NetName=VCC_5V Pin=C1-1
+Added Pin To Net: NetName=VCC_5V Pin=C31-2
+Added Pin To Net: NetName=VCC_5V Pin=C36-1
+Added Pin To Net: NetName=VCC_5V Pin=C43-1
+Added Pin To Net: NetName=VCC_5V Pin=D9-2
+Added Pin To Net: NetName=VCC_5V Pin=F2-2
+Added Pin To Net: NetName=VCC_5V Pin=Q1-1
+Added Pin To Net: NetName=VCC_5V Pin=Q1-1
+Added Pin To Net: NetName=VCC_5V Pin=Q1-1
+Added Pin To Net: NetName=VCC_5V Pin=Q1-1
+Added Pin To Net: NetName=VCC_5V Pin=R1-2
+Added Pin To Net: NetName=VCC_5V Pin=R2-2
+Added Pin To Net: NetName=VCC_5V Pin=R4-2
+Added Pin To Net: NetName=VCC_5V Pin=R32-2
+Added Pin To Net: NetName=VCC_5V Pin=R47-1
+Added Pin To Net: NetName=VCC_5V Pin=R51-1
+Added Pin To Net: NetName=VCC_5V Pin=R?-2
+Added Pin To Net: NetName=VCC_5V Pin=SW1-2
+Added Pin To Net: NetName=VCC_5V Pin=U1-3
+Added Pin To Net: NetName=VCC_5V Pin=U3-3
+Added Net: Name=VCC_5V
+Added Pin To Net: NetName=VCC_EXT Pin=D1-1
+Added Pin To Net: NetName=VCC_EXT Pin=J6-1
+Added Net: Name=VCC_EXT
+Added Pin To Net: NetName=VCC_G Pin=C19-2
+Added Pin To Net: NetName=VCC_G Pin=C20-2
+Added Pin To Net: NetName=VCC_G Pin=C21-2
+Added Pin To Net: NetName=VCC_G Pin=C22-2
+Added Pin To Net: NetName=VCC_G Pin=J3-3
+Added Pin To Net: NetName=VCC_G Pin=J4-3
+Added Pin To Net: NetName=VCC_G Pin=L1-1
+Added Net: Name=VCC_G
+Added Class: Name=mach4_2
+Added Class: Name=MACH4
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

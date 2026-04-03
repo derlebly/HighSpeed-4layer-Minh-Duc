@@ -1,0 +1,16 @@
+Change Component Footprint: Designator=J2 Old Footprint=Medium - Header 3 New Footprint=J3
+Change Component Footprint: Designator=J9 Old Footprint=Medium - Header 3 New Footprint=J3
+Change Component Comment : Designator=J2 Old Comment=Header 3 - M New Comment=J3
+Change Component Comment : Designator=J9 Old Comment=Header 3 - M New Comment=J3
+Change component parameters: Designator = "J2"; Footprint = "J3"; UniqueID = "\VAXMGRUM"
+Change component parameters. Clean all parameters for all variants
+Change component parameters: Designator = "J9"; Footprint = "J3"; UniqueID = "\OSENFHHJ"
+Change component parameters. Clean all parameters for all variants
+Added Component: Designator=J6(J2)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=VCC_EXT Pin=J6-1
+Added Pin To Net: NetName=GND Pin=J6-2
+Added Member To Class: ClassName=mach4_2 Member=Component J2 J3
+Added Member To Class: ClassName=mach4_2 Member=Component J6 J2
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

@@ -1,0 +1,21 @@
+Removed Pin From Net: NetName=VCC_EXT Pin=D1-1
+Removed Member From Class: ClassName=MACH4 Member=D1
+Change Component Footprint: Designator=D2 Old Footprint=DIOT New Footprint=res2
+Change Component Footprint: Designator=D5 Old Footprint=DIOT New Footprint=res2
+Change Component Footprint: Designator=D6 Old Footprint=DIOT New Footprint=res2
+Change Component Footprint: Designator=D9 Old Footprint=DIOT New Footprint=res2
+Change Component Footprint: Designator=D66 Old Footprint=DIOT New Footprint=res2
+Change Component Comment : Designator=D9 Old Comment=BS819W New Comment=DIOT
+Change Component Comment : Designator=D2 Old Comment=GREEN New Comment=DIOT
+Change Component Comment : Designator=D5 Old Comment=GREEN New Comment=DIOT
+Change Component Comment : Designator=D66 Old Comment=PDZVTR5.1B New Comment=DIOT
+Change Component Comment : Designator=D6 Old Comment=RED New Comment=DIOT
+Added Component: Designator=*(res3)
+Add component. Clean all parameters for all variants
+Added Pin To Net: NetName=VCC_EXT Pin=*-1
+Added Pin To Net: NetName=Net*_2 Pin=*-2
+Added Pin To Net: NetName=Net*_2 Pin=F6-1
+Added Net: Name=Net*_2
+Added Member To Class: ClassName=MACH4 Member=Component * RES
+Added Room: Name=MACH4
+Added Room: Name=mach4_2

@@ -1,0 +1,14 @@
+Removed Pin From Net: NetName=RX_A Pin=U1-1
+Removed Pin From Net: NetName=RX_A Pin=U1-1
+Removed Pin From Net: NetName=TX_A Pin=U1-4
+Removed Pin From Net: NetName=RX_A Pin=U11-1
+Removed Pin From Net: NetName=TX_A Pin=U11-2
+Added Pin To Net: NetName=RX_B Pin=U1-1
+Added Pin To Net: NetName=RX_B Pin=U1-1
+Added Pin To Net: NetName=RX_B Pin=U11-1
+Added Net: Name=RX_B
+Added Pin To Net: NetName=TX_B Pin=U1-4
+Added Pin To Net: NetName=TX_B Pin=U11-2
+Added Net: Name=TX_B
+Added Room: Name=MACH4
+Added Room: Name=mach4_2
